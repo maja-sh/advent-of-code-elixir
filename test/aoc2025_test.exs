@@ -70,4 +70,10 @@ defmodule Aoc2025Test do
     #IO.inspect Aoc2025.Day10.part_two(input)
   end
 
+  test "day11" do
+    input = load_input("day11.txt")
+    # assert Aoc2025.Day11.part_one(input) == 652
+    IO.inspect Aoc2025.Day11.part_two(input)
+  end
+
 end
