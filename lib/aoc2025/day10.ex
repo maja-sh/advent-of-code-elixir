@@ -64,7 +64,7 @@ defmodule Aoc2025.Day10 do
       |> Enum.sum()
   end
 
-  def part_two(input) do
+  def part_two(_input) do
   end
 
 end

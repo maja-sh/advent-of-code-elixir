@@ -15,4 +15,10 @@ defmodule Aoc2026Test do
     assert Aoc2026.Day01.part_two(input) == 449414595
   end
 
+  test "day02" do
+    input = load_input("day02.txt")
+    assert Aoc2026.Day02.part_one(input) == 3228
+    assert Aoc2026.Day02.part_two(input) == 5443
+  end
+
 end
