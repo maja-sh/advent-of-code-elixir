@@ -24,7 +24,7 @@ defmodule Aoc2026Test do
   test "day03" do
     input = load_input("day03.txt")
     assert Aoc2026.Day03.part_one(input) == 357
-    #IO.inspect Aoc2026.Day03.part_two(input)
+    assert Aoc2026.Day03.part_two(input) == 1588
   end
 
 
